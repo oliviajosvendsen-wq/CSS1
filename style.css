@@ -35,4 +35,65 @@ p{
     padding: 10px;}
 a{
     color: rgb(0, 0, 255);
-}
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-shadow: 1px 1px 3px rgb(255, 255, 255);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: normal;
+    text-decoration: none;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    border: 1px solid rgb(0, 0, 0);
+    padding: 10px;  
+    display: inline-block;}
+a:hover{
+    color: rgb(255, 0, 0);}
+header{
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 20px;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    background-color: rgb(135, 206, 235);  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;}
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 150px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);}
+nav{
+    text-align: center;
+    margin-bottom: 50px;
+    padding: 10px; 
+    background-color: rgb(135, 206, 235);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;}
+nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;}
+nav a:hover{
+    text-decoration: underline;}
+section{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;}
+footer{
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    border-top: 2px solid rgb(0, 0, 0);
+    background-color: rgb(135, 206, 235);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;}
+footer p{
+    margin: 0;}
+
